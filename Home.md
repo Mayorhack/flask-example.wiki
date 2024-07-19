@@ -10,7 +10,7 @@ Contributions on this repository would provide the bot an avenue to interact wit
 ### Features
 whilst this repository serves, on the interim - a PR generator for a seamless interaction with the bot, it also provides a safe heaven for individuals in non related programming fields to have a hands on leaning experience.
 
-### [Sections]()
+### Sections
 To get started, look at the following resources on how setup the web app in the sections below
 
 - 
