@@ -1,4 +1,4 @@
-- [Home]()
+- [Home](https://github.com/Mayorhack/flask-example/wiki)
   - [synopsis]()
 - [Sections]()
   - []()
