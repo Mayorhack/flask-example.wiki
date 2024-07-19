@@ -4,7 +4,7 @@
   - []()
   - []()
   - []()
-- [Troubleshooting]()
+- [Troubleshooting](https://github.com/Mayorhack/flask-example/wiki/Troubleshooting)
 - [Resources]()
 - [Contributing]()
 - [Conclusion]()
