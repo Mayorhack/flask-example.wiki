@@ -17,4 +17,4 @@ To get started, look at the following resources on how setup the web app in the 
 - 
 -
 
-## Looking to get to learn more, check out [Resources]() for more related information.
+## Looking to get to learn more, check out [Resources](https://github.com/Mayorhack/flask-example/wiki/Resources) for more related information.
