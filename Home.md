@@ -1,0 +1,19 @@
+# Welcome to the flask-example web app test bot repository wiki!
+This is the official documentation for this web app test bot repository. This wiki provides an extensive guide on how to adopt, setup, use and subsequently contribute to this project
+
+### Synopsis
+This `flask-example` web app provide an extended layer for the [HNG-bot5](https://github.com/Zenitugo/interns-bot-4-docker-deployment/wiki) bot in testing the deployment pull requests.
+
+### Overview
+Contributions on this repository would provide the bot an avenue to interact with Pull Requests - providing real-time deployment status and links to the deployed PR environment.
+
+### Features
+whilst this repository serves, on the interim - a PR generator for a seamless interaction with the bot, it also provides a safe heaven for individuals in non related programming fields to have a hands on leaning experience.
+
+### Sections
+To get started, look at the following resources on how setup the web app in the sections below
+- 
+- 
+-
+
+## Looking to get to learn more, check out [Resources]() for more related information.
