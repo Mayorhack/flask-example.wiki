@@ -2,7 +2,7 @@
 This is the official documentation for this web app test bot repository. This wiki provides an extensive guide on how to adopt, setup, use and subsequently contribute to this project
 
 ### Synopsis
-This `flask-example` web app provide an extended layer for the [HNG-bot5](https://github.com/Zenitugo/interns-bot-4-docker-deployment/wiki) bot in testing the deployment pull requests.
+This `flask-example` web app provide an extended layer for the [interns-bot-4-docker](https://github.com/Zenitugo/interns-bot-4-docker-deployment/wiki) bot in testing the deployment pull requests.
 
 ### Overview
 Contributions on this repository would provide the bot an avenue to interact with Pull Requests - providing real-time deployment status and links to the deployed PR environment.
