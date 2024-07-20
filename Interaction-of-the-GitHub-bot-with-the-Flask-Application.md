@@ -23,7 +23,6 @@
 
 ##### Automated Deployment
 1. **Automate Deployment**:
-   - Use GitHub Actions for CI/CD.
    - Provide real-time deployment status updates in PR comments.
 
 ##### Bot Cleanup
