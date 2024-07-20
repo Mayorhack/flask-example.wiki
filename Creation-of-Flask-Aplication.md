@@ -1,6 +1,4 @@
-### Welcome to the flask-example web app test bot repository wiki!
-
-#### 1. Creation of Flask Application
+### Creation of Flask Application
 
 ##### Setup and Installation
 1. **Install Flask**: 
