@@ -17,6 +17,6 @@ To get started, look at the following resources on how setup the web app in the 
 
 - [Creation of Flask Aplication](Creation-of-Flask-Aplication)
 - [Interaction of the GitHub bot with the Flask Application](Interaction-of-the-GitHub-bot-with-the-Flask-Application)
-- [GitHub APP](Creation-of-GitHub-App)
+- [GitHub APP](GitHub APP)
 
 ## Looking to get to learn more, check out [Resources](https://github.com/Mayorhack/flask-example/wiki/Resources) for more related information.
