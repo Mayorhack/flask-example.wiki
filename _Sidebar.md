@@ -4,6 +4,4 @@
   - [Creation of Flask Aplication](Creation-of-Flask-Aplication)
   - [Interaction of the GitHub bot with the Flask Application](Interaction-of-the-GitHub-bot-with-the-Flask-Application)
 - [Troubleshooting](Troubleshooting)
-- [Resources]()
-- [Contributing]()
 - [Conclusion](Conclusion)
