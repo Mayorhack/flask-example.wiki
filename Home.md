@@ -13,8 +13,7 @@ whilst this repository serves, on the interim - a PR generator for a seamless in
 ### Sections
 To get started, look at the following resources on how setup the web app in the sections below
 
-- 
-- 
--
+- Creation of 
+- Interaction
 
 ## Looking to get to learn more, check out [Resources](https://github.com/Mayorhack/flask-example/wiki/Resources) for more related information.
