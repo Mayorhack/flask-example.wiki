@@ -1,6 +1,6 @@
 # Creation of GitHub App
 
-For the bot to deploy the code on our repo we created a GitHub App to connect to our Porbote code using Webhooks.
+For the bot to deploy the code on our repo we created a GitHub App to connect to our Probot code using Webhooks.
 
 To create a GitHub App
 
