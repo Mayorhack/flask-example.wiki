@@ -1,0 +1,3 @@
+### Conclusion
+
+We extend our heartfelt gratitude to the organizers of the [HNG Internship](https://hng.tech/internship) for providing the source code that served as the foundation for this project. We also thank everyone who contributed to the creation and documentation of the Dockerfile and related resources. Your efforts have been invaluable in making this repository a comprehensive and useful resource for developers. Thank you for your dedication and hard work!
