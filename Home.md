@@ -1,7 +1,7 @@
 # Welcome to the flask-example web app test bot repository wiki!
-# This is the official documentation for this web app test bot repository. 
-# Meet our team of project collaborators [AUTHORS](AUTHORS).
-# This wiki provides an extensive guide on how to adopt, setup, use and subsequently contribute to this project
+## This is the official documentation for this web app test bot repository. 
+## Meet our team of project collaborators [AUTHORS](AUTHORS).
+## This wiki provides an extensive guide on how to adopt, setup, use and subsequently contribute to this project
 
 ### Synopsis
 This `flask-example` web app provide an extended layer for the [interns-bot-4-docker](https://github.com/Zenitugo/interns-bot-4-docker-deployment/wiki) bot in testing the deployment pull requests.
