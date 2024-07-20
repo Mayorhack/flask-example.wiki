@@ -2,7 +2,7 @@
 
 For the bot to deploy the code on our repo we created a GitHub App to connect to our Probot code using Webhooks.
 
-To create a GitHub App
+## To create a GitHub App
 
 - go to the profile icon at the top right of your GitHub account.
 - go to settings.
@@ -31,7 +31,7 @@ To create a GitHub App
 
 - click on the button Create GitHub App
 
-To see your app:
+## To see your app:
 
 - click on settings
 
