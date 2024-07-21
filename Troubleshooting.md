@@ -1,6 +1,6 @@
-#### Troubleshooting Guide
+## Troubleshooting Guide
 
-##### Common Issues and Solutions
+### Common Issues and Solutions
 
 1. **Flask Application Not Starting**
    - **Symptom**: Running `python app.py` or `python main.py` results in an error.
@@ -44,7 +44,7 @@
      - Verify webhook configuration for PR closure.
      - Inspect Flask application logs for errors during cleanup.
 
-##### Logs and Monitoring
+### Logs and Monitoring
 
 1. **Flask Logs**
    - Use `print()` statements or Flask’s built-in logging to debug issues.
