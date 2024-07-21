@@ -1,6 +1,6 @@
-### Creation of Flask Application
+## Creation of Flask Application
 
-##### Setup and Installation
+### Setup and Installation
 1. **Install Flask**: 
    ```bash
    pip install Flask
@@ -19,7 +19,7 @@
    pip install -r requirements.txt
    ```
 
-##### Application Structure
+### Application Structure
 1. **Create `app.py`**:
    ```python
    from flask import Flask
@@ -38,7 +38,7 @@
    python app.py
    ```
 
-##### Docker Setup
+### Docker Setup
 1. **Create `Dockerfile`**:
    ```Dockerfile
    FROM python:3.8-slim
